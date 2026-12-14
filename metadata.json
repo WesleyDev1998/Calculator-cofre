@@ -1,0 +1,6 @@
+{
+  "name": "Calculator Vault — Edição Xiaomi & Studio Android",
+  "description": "Cofre criptografado AES-256-GCM disfarçado de calculadora Xiaomi com negação plausível, aba lateral de redefinição de senha, visualizador deslizante e código-fonte Android completo (.zip).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
